@@ -1,13 +1,13 @@
 class Kaikai < Formula
   desc "Functional language with effects, LLVM backend, and structured concurrency"
   homepage "https://github.com/kaikailang-org/kaikai"
-  version "0.211.1"
+  version "0.211.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kaikailang-org/kaikai/releases/download/v0.211.1/kaikai-v0.211.1-darwin-arm64.tar.gz"
-      sha256 "ae50e2dbadee1ba37439fda88ea2440c61dbc966177818e5bb9a8c492e12e312"
+      url "https://github.com/kaikailang-org/kaikai/releases/download/v0.211.2/kaikai-v0.211.2-darwin-arm64.tar.gz"
+      sha256 "b35fbb76456cc4ee7c5d39ed32fecda327ff6eb0ca72f8dfd80ee30cfffab6a5"
     end
   end
 
